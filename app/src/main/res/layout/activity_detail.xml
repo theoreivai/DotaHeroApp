@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:minHeight="?attr/actionBarSize"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        app:title="Name Hero"
+        app:titleTextColor="@color/black"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/imgHero"
+                android:layout_width="@dimen/_80sdp"
+                android:layout_height="@dimen/_80sdp"
+                android:layout_margin="@dimen/_8sdp"
+                android:scaleType="fitXY"
+                android:layout_gravity="center_horizontal"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvNameHero"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="name Hero"
+                    android:textSize="@dimen/_18ssp"
+                    android:layout_centerHorizontal="true"/>
+
+                <ImageButton
+                    android:id="@+id/btnFav"
+                    android:layout_width="@dimen/_16sdp"
+                    android:layout_height="@dimen/_16sdp"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    android:src="@drawable/ic_fav_off"
+                    android:layout_toEndOf="@id/tvNameHero"
+                    android:layout_centerInParent="true"
+                    android:background="@android:color/transparent"
+                    />
+
+            </RelativeLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_horizontal">
+
+                <ImageView
+                    android:id="@+id/imgAttr"
+                    android:layout_width="@dimen/_15sdp"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginEnd="@dimen/_5sdp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_uni"/>
+
+                <TextView
+                    android:id="@+id/tvAttrHero"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="attribut Hero"
+                    android:textSize="@dimen/_12ssp"/>
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:paddingLeft="@dimen/_5sdp"
+                android:paddingRight="@dimen/_5sdp">
+
+                <TextView
+                    android:id="@+id/tvAttack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Attack Type"
+                    android:textSize="@dimen/_14ssp"/>
+
+                <TextView
+                    android:id="@+id/tvType"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:text="Melee"
+                    android:textSize="@dimen/_14ssp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_16sdp"
+                android:paddingLeft="@dimen/_5sdp"
+                android:paddingRight="@dimen/_5sdp"
+                >
+
+                <TextView
+                    android:id="@+id/tvBaseHealth"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Base Health"
+                    android:textSize="@dimen/_14ssp"/>
+
+                <TextView
+                    android:id="@+id/tvHealth"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:text="0"
+                    android:textSize="@dimen/_14ssp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="@dimen/_5sdp"
+                android:paddingRight="@dimen/_5sdp">
+
+                <TextView
+                    android:id="@+id/tvBaseMana"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Base Mana"
+                    android:textSize="@dimen/_14ssp"/>
+
+                <TextView
+                    android:id="@+id/tvMana"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:text="0"
+                    android:textSize="@dimen/_14ssp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="@dimen/_5sdp"
+                android:paddingRight="@dimen/_5sdp">
+
+                <TextView
+                    android:id="@+id/tvBaseArmor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Base Armor"
+                    android:textSize="@dimen/_14ssp"/>
+
+                <TextView
+                    android:id="@+id/tvArmor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:text="0"
+                    android:textSize="@dimen/_14ssp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="@dimen/_5sdp"
+                android:paddingRight="@dimen/_5sdp">
+
+                <TextView
+                    android:id="@+id/tvBaseAttack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Base Attack"
+                    android:textSize="@dimen/_14ssp"/>
+
+                <TextView
+                    android:id="@+id/tvAttackMin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toStartOf="@id/tvDash"
+                    android:text="0"
+                    android:textSize="@dimen/_14ssp" />
+
+                <TextView
+                    android:id="@+id/tvDash"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toStartOf="@id/tvAttackMax"
+                    android:text=" - "
+                    android:textSize="@dimen/_14ssp" />
+
+                <TextView
+                    android:id="@+id/tvAttackMax"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:text="0"
+                    android:textSize="@dimen/_14ssp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="@dimen/_5sdp"
+                android:paddingRight="@dimen/_5sdp"
+                android:layout_marginTop="@dimen/_14ssp">
+
+                <TextView
+                    android:id="@+id/tvMoveSpeed"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Move Speed"
+                    android:textSize="@dimen/_14ssp"/>
+
+                <TextView
+                    android:id="@+id/tvSpeed"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:text="0"
+                    android:textSize="@dimen/_14ssp" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/tvRolesHero"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Roles"
+                android:textSize="@dimen/_16ssp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/_14sdp"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_14sdp"
+                android:paddingStart="@dimen/_5sdp"
+                android:paddingEnd="@dimen/_4sdp">
+
+                <TextView
+                    android:id="@+id/tvRoles1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roles"
+                    android:textSize="@dimen/_14ssp"
+                    android:layout_alignParentStart="true"/>
+
+                <TextView
+                    android:id="@+id/tvRoles2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roles"
+                    android:textSize="@dimen/_14ssp"
+                    android:layout_toStartOf="@id/tvRoles3"
+                    android:layout_toEndOf="@id/tvRoles1"
+                    android:gravity="center"/>
+
+                <TextView
+                    android:id="@+id/tvRoles3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roles"
+                    android:textSize="@dimen/_14ssp"
+                    android:layout_alignParentEnd="true"/>
+
+                <TextView
+                    android:id="@+id/tvRoles4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roles"
+                    android:textSize="@dimen/_14ssp"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:layout_below="@id/tvRoles1"/>
+
+                <TextView
+                    android:id="@+id/tvRoles5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roles"
+                    android:textSize="@dimen/_14ssp"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:layout_below="@id/tvRoles1"
+                    android:layout_toStartOf="@id/tvRoles6"
+                    android:layout_toEndOf="@id/tvRoles4"
+                    android:gravity="center"/>
+
+                <TextView
+                    android:id="@+id/tvRoles6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roles"
+                    android:textSize="@dimen/_14ssp"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:layout_below="@id/tvRoles1"
+                    android:layout_alignParentEnd="true"/>
+
+                <TextView
+                    android:id="@+id/tvRoles7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roles"
+                    android:textSize="@dimen/_14ssp"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:layout_below="@id/tvRoles4"/>
+
+                <TextView
+                    android:id="@+id/tvRoles8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roles"
+                    android:textSize="@dimen/_14ssp"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:layout_below="@id/tvRoles4"
+                    android:layout_toStartOf="@id/tvRoles9"
+                    android:layout_toEndOf="@id/tvRoles7"
+                    android:gravity="center"/>
+
+                <TextView
+                    android:id="@+id/tvRoles9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roles"
+                    android:textSize="@dimen/_14ssp"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:layout_below="@id/tvRoles4"
+                    android:layout_alignParentEnd="true"/>
+
+            </RelativeLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

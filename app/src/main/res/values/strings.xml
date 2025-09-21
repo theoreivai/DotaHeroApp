@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">DotaHeroApp</string>
+
+    <string name="all">All</string>
+    <string name="carry">Carry</string>
+    <string name="disabler">Disabler</string>
+    <string name="escape">Escape</string>
+    <string name="support">Support</string>
+    <string name="jungler">Jungler</string>
+    <string name="pusher">Pusher</string>
+    <string name="nuker">Nuker</string>
+    <string name="durable">Durable</string>
+    <string name="initiator">Initiator</string>
+    <string name="sort">sort</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
